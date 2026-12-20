@@ -1,3 +1,4 @@
+import AttendanceHRDView from './components/AttendanceHRDView';
 import React, { useState } from 'react';
 import LoginView from './components/LoginView';
 import ExecutiveOwnerSuite from './components/ExecutiveOwnerSuite';
